@@ -41,6 +41,7 @@ int main()
     return 0;
 }
 
+
 /*
     Step 1 : Accept the number of elements form user
     Step 2 : Allocate that memory dynamically
