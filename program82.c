@@ -30,6 +30,7 @@ int main()
     {
         scanf("%d",&ptr[iCnt]);
     }
+    
     EvenDisplay(ptr,iLength);
 
     free(ptr);
