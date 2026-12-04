@@ -2,7 +2,6 @@
 // Output : 0   -1  -2   -3    -4
 
 #include<stdio.h>
-
 void Display(int iNo)
 {
     int iCnt = 0;
