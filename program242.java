@@ -23,6 +23,7 @@ class Digits
 class program242
 {
     public static void main(String A[])
+    
     {
         Scanner sobj = new Scanner(System.in);
         int iValue = 0, iRet = 0;
@@ -34,5 +35,6 @@ class program242
         iRet = dobj.MultiplicationDigits(iValue);
 
         System.out.println("Multiplication of digits : "+iRet);
+        
     }
 }
