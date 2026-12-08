@@ -14,6 +14,7 @@ bool CheckBit(int iNo)
 }
 
 int main()
+
 {
     int iValue = 0;
     bool bRet = false;
