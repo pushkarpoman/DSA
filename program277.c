@@ -13,6 +13,7 @@ void DisplayR(int iNo)
 
 int main()
 {
+    
     int iValue = 0;
 
     printf("Enter the frequency : \n");
@@ -23,4 +24,5 @@ int main()
     printf("End of main\n");
     
     return 0;
+    
 }
