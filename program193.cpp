@@ -54,6 +54,7 @@ class Array
         }
 };
 
+
 int main()
 {
     int iLength = 0, iRet = 0;
