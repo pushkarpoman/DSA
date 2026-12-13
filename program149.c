@@ -1,6 +1,7 @@
 #include<stdio.h>
 
 int main()
+
 {
     char Arr[30];
     char *ptr = Arr;
@@ -24,4 +25,5 @@ int main()
     ptr++;
     
     return 0;
+    
 }
