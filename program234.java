@@ -10,6 +10,7 @@ class Rectagle
     }
 }
 
+
 class program234
 {
     public static void main(String A[])
