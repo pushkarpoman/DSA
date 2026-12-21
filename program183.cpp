@@ -1,6 +1,7 @@
 #include<iostream>
 using namespace std;
 
+
 int main()
 {
     int iNo1 = 10, iNo2 = 11, iAns = 0;
