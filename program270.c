@@ -1,6 +1,7 @@
     #include<stdio.h>
 
     void DisplayR()
+
     {
         static int iCnt = 1;
 
