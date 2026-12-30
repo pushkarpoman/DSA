@@ -12,6 +12,7 @@ int SumDigitsI(int iNo)
     return iSum;
 }
 
+
 int main()
 {
     int iValue = 0, iRet = 0;
